@@ -233,15 +233,17 @@ Savitribai Phule Pune University
 - Contributing to developer communities
 
 ---
-
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravanshidruk16&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravanshidruk16&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shravanshidruk16&layout=compact&theme=default)
+## 💻 Most Used Languages
 
-![GitHub Streak](https://streak-stats.demolab.com?user=shravanshidruk16&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shravanshidruk16&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
 
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shravanshidruk16&theme=github-dark-blue&hide_border=true)
 ---
 
 ## 🤝 Let's Connect
